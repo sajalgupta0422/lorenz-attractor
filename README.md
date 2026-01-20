@@ -1,4 +1,4 @@
-![Lorenz Attractor Glow](lorenz_github_cropped.gif)
+![Lorenz Attractor Glow](lorenz_github_hero.gif)
 
 # Cinematic Chaos: The Lorenz Attractor in Ember Glow
 
